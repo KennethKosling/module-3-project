@@ -100,6 +100,26 @@ nav {
   position: relative;
   border-bottom: 2px solid transparent;
   transition: 300ms ease;
+  margin: 0 24px;
+}
+
+.nav__link--primary {
+  color: rgb(255, 255, 255);
+  background-color: rgb(100, 21, 255);
+  line-height: 1.5;
+  width: auto;
+  margin: 2px 0 0;
+  padding: 10px 32px;
+  border-radius: 9999px;
+  border-width: medium;
+  border-style: none;
+  border-color: currentColor;
+  border-image: none;
+  transition: 300ms ease;
+}
+
+.login {
+  margin-left: 48px;
 }
 
 .btn__menu {
