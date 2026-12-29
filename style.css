@@ -810,7 +810,7 @@ PRICING ↓
   font-size: 20px;
   font-weight: 700;
   line-height: 1.5;
-  letter-spacing: 0.025rem;
+  letter-spacing: 0.025em;
 }
 
 .plan__feature {
@@ -841,7 +841,7 @@ PRICING ↓
   padding-bottom: 1rem;
   font-size: 0.875rem;
   text-transform: uppercase;
-  letter-spacing: 0.05rem;
+  letter-spacing: 0.05em;
 }
 
 .plan__button:hover {
