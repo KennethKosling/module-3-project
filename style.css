@@ -294,6 +294,11 @@ header .row {
   transition: border-color 300ms;
 }
 
+.header__email--input::placeholder {
+  color: #a0aec0;
+  opacity: 1;
+}
+
 .header__email--input:hover {
   border-color: rgba(160, 174, 192);
 }
